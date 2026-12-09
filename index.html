@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Hand Bloom — Gesture Flower</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- hidden video: MediaPipe reads frames from this -->
+  <video class="input_video" style="display:none;"></video>
+  <!-- visible canvas: internal resolution matches the camera (1280x720),
+       CSS stretches/crops it to fill the whole viewport -->
+  <canvas class="output_canvas" width="1280" height="720"></canvas>
+
+  <div class="overlay">
+    <h1>🌸 Hand Bloom</h1>
+    <p class="hint">Allow camera access, then pinch your thumb + index finger and open your hand to grow the flower.</p>
+  </div>
+
+  <!-- MediaPipe Hands (loaded from CDN, no npm install needed) -->
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/drawing_utils/drawing_utils.js" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js" crossorigin="anonymous"></script>
+
+  <script src="script.js"></script>
+</body>
+</html>
